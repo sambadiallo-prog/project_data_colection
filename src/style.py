@@ -134,7 +134,7 @@ def section(title):
 
 
 def footer():
-    st.markdown('<div class="footer">Data Collection exam project · Web scraping with Selenium & Web Scraper · '
+    st.markdown('<div class="footer">  Web scraping with Selenium & Web Scraper · '
                 'SQLite · Streamlit</div>', unsafe_allow_html=True)
 
 
