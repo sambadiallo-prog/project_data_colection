@@ -3,14 +3,14 @@ import streamlit as st
 from src.config import GOOGLE_FORM_URL, KOBO_FORM_URL
 from src.style import footer, page_header, section, step
 
-page_header("Evaluate the App",
+page_header("", "Evaluate the App",
             "Your opinion helps us improve the app. The same evaluation form is available on two platforms: "
             "choose the one you prefer.")
 
 forms = [
-    ("KoboToolbox", KOBO_FORM_URL, "ic-blue",
+    ("KoboToolbox", "", KOBO_FORM_URL, "ic-blue",
      "Smart form with conditional questions and an automatic satisfaction level."),
-    ("Google Forms", GOOGLE_FORM_URL, "ic-orange",
+    ("Google Forms", "", GOOGLE_FORM_URL, "ic-orange",
      "Quick and simple form, easy to fill on a computer, tablet or phone."),
 ]
 cols = st.columns(2)
