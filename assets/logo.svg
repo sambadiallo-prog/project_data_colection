@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="64" viewBox="0 0 300 64">
+  <rect x="2" y="6" width="52" height="52" rx="14" fill="#f47230"/>
+  <path d="M13 38 l4-10 a5 5 0 0 1 4.6-3 h12.8 a5 5 0 0 1 4.6 3 l4 10 v7 a2 2 0 0 1-2 2 h-3 a2 2 0 0 1-2-2 v-2 h-17 v2 a2 2 0 0 1-2 2 h-3 a2 2 0 0 1-2-2z" fill="#fff"/>
+  <circle cx="20" cy="38" r="2.6" fill="#f47230"/><circle cx="36" cy="38" r="2.6" fill="#f47230"/>
+  <path d="M19.5 33 l2.5-5.5 h12 l2.5 5.5z" fill="#f47230" opacity=".35"/>
+  <text x="66" y="31" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800" fill="#ffffff">AutoScope</text>
+  <text x="66" y="51" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="500" fill="#aab6cc" letter-spacing="1.5">SENEGAL · CAR DATA</text>
+</svg>

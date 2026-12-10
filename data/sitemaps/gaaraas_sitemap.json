@@ -1,0 +1,88 @@
+{
+  "_id": "gaaraas",
+  "startUrl": [
+    "https://www.gaaraas.com/fr/users/dakar-auto?page=[1-100]"
+  ],
+  "selectors": [
+    {
+      "id": "listing",
+      "parentSelectors": [
+        "_root"
+      ],
+      "type": "SelectorElement",
+      "selector": "a.common-ad-card",
+      "multiple": true,
+      "delay": 2000
+    },
+    {
+      "id": "title",
+      "parentSelectors": [
+        "listing"
+      ],
+      "type": "SelectorText",
+      "selector": "h4",
+      "multiple": false,
+      "regex": ""
+    },
+    {
+      "id": "region",
+      "parentSelectors": [
+        "listing"
+      ],
+      "type": "SelectorText",
+      "selector": "div.location",
+      "multiple": false,
+      "regex": ""
+    },
+    {
+      "id": "price",
+      "parentSelectors": [
+        "listing"
+      ],
+      "type": "SelectorText",
+      "selector": "span.price-wrap",
+      "multiple": false,
+      "regex": ""
+    },
+    {
+      "id": "mileage",
+      "parentSelectors": [
+        "listing"
+      ],
+      "type": "SelectorText",
+      "selector": "div.ad-vehicle-mileage div.value",
+      "multiple": false,
+      "regex": ""
+    },
+    {
+      "id": "gearbox",
+      "parentSelectors": [
+        "listing"
+      ],
+      "type": "SelectorText",
+      "selector": "div.transmission span",
+      "multiple": false,
+      "regex": ""
+    },
+    {
+      "id": "engine",
+      "parentSelectors": [
+        "listing"
+      ],
+      "type": "SelectorText",
+      "selector": "div.engine-capacity",
+      "multiple": false,
+      "regex": ""
+    },
+    {
+      "id": "status",
+      "parentSelectors": [
+        "listing"
+      ],
+      "type": "SelectorText",
+      "selector": "div.ribbon",
+      "multiple": false,
+      "regex": ""
+    }
+  ]
+}
