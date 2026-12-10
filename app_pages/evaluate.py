@@ -27,15 +27,5 @@ for col, (name, icon, url, color, text) in zip(cols, forms):
             else:
                 st.button(f"{name} form: link coming soon", disabled=True, width="stretch", key=name)
 
-section("What the form asks")
-left, right = st.columns(2)
-with left:
-    step(1, "About you", "Evaluation date, your role and how you accessed the app.")
-    step(2, "First impression and interface", "Design, navigation, labels, loading speed, your device.")
-    step(3, "Features and performance", "The features you tested, their usefulness, ease of use and accuracy.")
-with right:
-    step(4, "Problems encountered", "Errors or bugs you met, if any, and their description.")
-    step(5, "Overall satisfaction", "Your rating from 0 to 10, recommendation and intention to use the app again.")
-    step(6, "Suggestions for improvement", "Strengths, improvements and features you would like to see added.")
 
 footer()
